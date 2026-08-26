@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="자원봉사 모집공고 분야별 현황 및 검색 페이지" />
+  <title>자원봉사 모집공고 한눈에 보기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">행정안전부 자원봉사 모집공고</p>
+      <h1>자원봉사 모집공고 한눈에 보기</h1>
+      <p class="hero__text">분야별 모집 현황을 확인하고, 분야 또는 지역 키워드로 원하는 공고를 찾아보세요.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="news-title" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">CARD NEWS</p>
+          <h2 id="news-title">자원봉사 분야 안내</h2>
+        </div>
+        <p>첨부 카드뉴스 5종을 페이지에 직접 임베드했습니다.</p>
+      </div>
+      <div class="news-grid">
+        <img src="카드뉴스1.png" alt="자원봉사 우수사례 카드뉴스" loading="lazy" />
+        <img src="카드뉴스2.png" alt="환경보호 분야 카드뉴스" loading="lazy" />
+        <img src="카드뉴스3.png" alt="교육문화 분야 카드뉴스" loading="lazy" />
+        <img src="카드뉴스4.png" alt="보건의료 분야 카드뉴스" loading="lazy" />
+        <img src="카드뉴스5.png" alt="재난안전 분야 카드뉴스" loading="lazy" />
+      </div>
+    </section>
+
+    <section aria-labelledby="search-title" class="section search-section">
+      <div class="section-heading search-heading">
+        <div>
+          <p class="section-kicker">SEARCH</p>
+          <h2 id="search-title">분야·지역 검색</h2>
+        </div>
+        <strong id="resultCount" class="result-count" aria-live="polite">결과 0건</strong>
+      </div>
+      <label for="keyword" class="sr-only">분야 또는 지역 검색</label>
+      <div class="search-box">
+        <input id="keyword" type="search" placeholder="예: 환경, 교육, 서울, 부산" autocomplete="off" />
+        <button id="resetButton" type="button">전체보기</button>
+      </div>
+      <p class="search-help">분야명 또는 지역명을 입력하면 카드와 공고 목록이 동시에 필터링됩니다.</p>
+    </section>
+
+    <section aria-labelledby="summary-title" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">SUMMARY</p>
+          <h2 id="summary-title">분야별 모집 현황</h2>
+        </div>
+      </div>
+      <div id="fieldCards" class="field-grid"></div>
+    </section>
+
+    <section aria-labelledby="list-title" class="section">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">ANNOUNCEMENTS</p>
+          <h2 id="list-title">모집공고</h2>
+        </div>
+      </div>
+      <div id="announcementList" class="announcement-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>자원봉사 모집공고 데이터 기반 정적 웹 페이지</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
